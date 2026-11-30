@@ -543,7 +543,7 @@
   .rx-pan .bt-img { transform: scale(1.12); animation: rxPan 8s ease-in-out infinite alternate; }
   @keyframes rxZoom { from { transform: scale(1); } to { transform: scale(1.08); } }
   @keyframes rxPan { from { transform: scale(1.12) translateX(-4%); } to { transform: scale(1.12) translateX(4%); } }
-  .rx-bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; height: 31px; padding: 0 10px; overflow: hidden; background: rgba(15,15,15,.76);   /* 블러 없이 검정 투명도만 */ color: #fff; font-size: 12px; font-weight: 400; text-align: left; }   /* 12px Regular (썸네일 라벨의 굵기를 물려받지 않게) */
+  .rx-bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; height: 31px; padding: 0 10px; overflow: hidden; background: rgba(15,15,15,.76);   /* 블러 없이 검정 투명도만 */ color: #fff; font-size: 13px; font-weight: 400; text-align: left; }   /* 13px Regular (11-30 12 → 13px, 사용자 요청) (썸네일 라벨의 굵기를 물려받지 않게) */
   .rx-bar.top { top: 0; bottom: auto; }
   .rx-line { display: block; height: 31px; line-height: 31px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .rx-line b { font-weight: 400; }
